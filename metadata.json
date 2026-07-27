@@ -1,0 +1,6 @@
+{
+  "name": "MeckTech Solar & Inverter Solutions",
+  "description": "MeckTech professional solar PV and inverter installation, load calculation, consultation booking, and project gallery for homes and businesses in Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
